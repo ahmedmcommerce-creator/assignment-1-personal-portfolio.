@@ -1,0 +1,197 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+body{
+  background-color: #dadde3;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+}
+
+.hr {
+  border: none;
+  width: 100%;
+  border: 1px solid #dcedff;
+  margin: 20px 0;
+}
+
+.bg-grey {
+  background-color: #F3F6FA;
+}
+
+.c-grey {
+color:#F3F6FA ; 
+}
+.c-darkBlue {
+  color: #18487B;
+}
+
+.bg-darkBlue{
+   background-color: #18487B;
+}
+
+.bg-Buttons {
+  background-color: #2A5684;
+}
+
+.br
+{
+  border: #55789D 1px solid;
+}
+.c-line {
+  background-color: #55789D ;
+}
+
+.card1 {
+  text-align: center;
+  margin: 20px 0;
+  padding: 20px 0;
+  border-radius: 20px;
+}
+.container .card1 p {
+  margin: 10px;
+}
+.container .card1 .menu {
+  margin: 30px 0;
+}
+
+.container .card1 .menu a {
+  text-decoration: none;
+  padding: 10px 15px;
+  margin: 0 10px;
+  border-radius: 20px;
+}
+.container .card2 {
+
+  margin: 20px 0;
+  padding: 10px 20px;
+  border-radius: 20px;
+}
+  #Boldblue {
+    font-size: large;
+    color: dodgerblue;
+     border-radius: 20px;
+  }
+  .td-img {
+    width: 30%;
+  }
+  .td-caption {
+    width: 65%;
+  }
+  .td-caption p{
+    margin: 20px 0;
+  }
+
+  .container .card2 .img {
+     width: 100px;
+  }
+
+.container .card2 img {
+  width: 100%;
+  border-radius: 100px;
+}
+.container .card2 .C2Button a {
+  text-decoration: none;
+  padding: 10px 15px;
+  margin: 0 10px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.container .card3{
+  background-color: #F3F6FA;
+   margin: 20px 0;
+  padding: 20px 10px ;
+  border-radius: 20px;
+}
+
+.card3 table{
+  border-spacing: 20px;
+}
+
+.card3 table tr td {
+  width: 25%;
+  background-color: #F9FCFE;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.card3 table tr td p {
+margin-top: 20px;
+}
+
+
+.container .card4 {
+  background-color: #F3F6FA;
+  border-radius: 20px;
+  padding: 20px;
+}
+
+
+.container .card4 .section-1, .container .card4 .section-2 {
+  border-left: 5px #18487B solid;
+ border-radius: 5px;
+ padding: 20px;
+ background-color: #dcedff;
+ margin: 20px 0;
+}
+
+
+.container .card4 table {
+  border-spacing: 20px;
+}
+
+.container .card4 table tr td img {
+
+  border-radius: 20px;
+  width: 80px;
+  /* margin: 10px 0; */
+}
+
+.container .card4 table tr td h4, .container .card4 table tr td p{
+  margin: 10px 0;
+}
+
+
+
+.container .card4 .box2 {
+ 
+   border-radius: 20px;
+    margin: 10px 0;
+}
+
+.card5 {
+  margin: 20px 0;
+  padding: 20px;
+  border-radius: 20px;
+  color: #F3F6FA;
+}
+
+.card5 p{
+  margin: 20px 0;
+}
+
+.card5-buttons button{
+border-radius: 20px;
+border: none;
+padding: 10px 15px;
+border: 1px #55789D solid;
+background-color: #2A5684;
+color: #F3F6FA;
+cursor: pointer;
+}
+
+.footer {
+  background-color: #071A35;
+  color: #F9FCFE;
+  text-align: center;
+  padding: 50px 0;
+  margin: 20px 0;
+  border-radius: 20px;
+}
+
+.footer span{
+  color: #7ECDFE;
+}
